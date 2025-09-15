@@ -12,3 +12,5 @@ Our capstone would be focused on making a controlled RFID/NFC security system th
 * Working Demo and Documentation
 
 **References**
+Onumadu, Princewill, and Hossein Abroshan. “Near-field communication (NFC) cyber threats and mitigation solutions in payment transactions: A Review.” Sensors, vol. 24, no. 23, 21 Nov. 2024, p. 7423, https://doi.org/10.3390/s24237423. 
+Wang, Yifeng, et al. “Deep-learning-aided RF fingerprinting for NFC Relay Attack Detection.” Electronics, vol. 12, no. 3, 21 Jan. 2023, p. 559, https://doi.org/10.3390/electronics12030559. 
