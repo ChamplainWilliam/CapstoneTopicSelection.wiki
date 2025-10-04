@@ -1,0 +1,41 @@
+# RFID Security Literature Review
+
+The primary source of comprehensive information on RFID security vulnerabilities and countermeasures comes from the foundational work by Xiao, Gibbons, and Lebrun [1]. Several studies have documented specific attack vectors and security implementations [2, 3], yet to the best of our knowledge, no single study comprehensively addresses the full spectrum of RFID security challenges across different tag types, frequency bands, and implementation environments while providing practical countermeasures for developers. While numerous studies have examined RFID applications in supply chain and access control [4], most existing research focuses either on theoretical cryptographic protocols or specific use cases rather than providing holistic security guidance for RFID device development.
+
+Xiao, Gibbons, and Lebrun [1] conducted extensive research on RFID security vulnerabilities for the Canadian Forces supply chain implementation. Their work identified major attack categories including attacks on authenticity, integrity, confidentiality, and availability. The study mapped specific threats—eavesdropping, man-in-the-middle, cloning, spoofing, replay attacks, and denial of service—to corresponding countermeasures. Critically, they emphasized that authentication and encryption are the most important security techniques, though implementing these on low-cost passive tags remains challenging due to computational limitations. The study provided practical case studies including the cracking of Texas Instruments DST-40 tags and Mifare Classic smartcards, demonstrating real-world vulnerabilities.
+
+Rieback, Crispo, and Tanenbaum [2] examined the evolution of RFID security from a different perspective, focusing on the distinction between read ranges: nominal read range, rogue scanning range, tag-to-reader eavesdropping range, and reader-to-tag eavesdropping range. Their work highlighted that security considerations must account for all these ranges, not just the intended operational range. The researchers also pioneered work on RFID malware, demonstrating that RFID tags could potentially carry SQL injection attacks to compromise backend databases [3]. This work was groundbreaking as it challenged the assumption that passive tags with limited memory (128 bits) were immune to virus attacks.
+
+Researchers at Johns Hopkins University and RSA Labs [5] demonstrated practical attacks on cryptographically protected RFID systems. Their successful compromise of the Texas Instruments TIRIS DST tags used in ExxonMobil SpeedPass devices revealed critical flaws in proprietary 40-bit encryption algorithms. The attack methodology involved reverse engineering through carefully chosen electronic queries, followed by brute force key cracking completed in 9-10 hours. This work provided crucial lessons: the importance of using standard cryptographic algorithms instead of proprietary ones, implementing longer key lengths (128-bit Triple DES or AES), and considering public key encryption for critical applications.
+
+Other researchers [6, 7, 8] provided valuable information on lightweight authentication protocols designed for resource-constrained RFID tags. The HB protocol and its variants (HB+, HB++) were proposed based on the Learning Parity with Noise (LPN) problem rather than traditional cryptography. However, these protocols faced challenges—the original HB protocol was vulnerable to active attacks, HB+ succumbed to man-in-the-middle attacks, and HB++ remained susceptible to adversaries pretending to be authentic readers. Alternative approaches like YA-TRAP, O-TRAP, and YA-TRAP+ used monotonically increasing timestamps and keyed hashes, though they introduced new vulnerabilities such as denial of service through timestamp manipulation.
+
+Real-world security incidents documented in the literature demonstrate the practical implications of RFID vulnerabilities. The Saflok hotel lock vulnerability affected over 3 million doors across 13,000 hotels in 131 countries, requiring individual patch deployment [9]. The Digoo DG-HAMB Smart Home Security System had missing encryption on RFID tags, enabling brief proximity attacks [9]. German researchers developed the RFID-Zapper, a simple device built from disposable camera components that permanently disables passive 13.56 MHz tags through electromagnetic pulse [10]. Security researchers at Flexilis demonstrated that e-passport RFID tags could potentially be used as bomb triggers by detecting their presence in a reader field [11].
+
+As discussed in these studies, existing RFID security implementations often prioritize cost and performance over security. Low-cost passive tags typically lack encryption capabilities and transmit data in plaintext, making them vulnerable to multiple attack vectors. The release of EPC Gen2V2 specifications promises enhanced security features, but widespread adoption remains limited. Current forensic and security tools can read RFID data but lack specific protocols for comprehensive analysis of RFID-specific vulnerabilities.
+
+As RFID technology continues expanding into critical applications including e-passports, healthcare patient tracking, pharmaceutical supply chains, and military logistics, the security implications grow more severe. Furthermore, no standardized security framework specifically addresses the unique constraints of passive RFID systems across different frequency bands (LF, HF, UHF, MW). Although industry standards from ISO and EPC Global define air interfaces and communication protocols, security specifications remain underdeveloped, particularly for low-cost tags where computational resources preclude traditional cryptographic approaches. Therefore, it is essential to develop updated security best practices that address the full lifecycle of RFID implementations—from tag manufacturing through deployment, operation, and decommissioning.
+
+## References
+
+1. Xiao Q, Gibbons T, Lebrun H. RFID Technology, Security Vulnerabilities, and Countermeasures. In: Supply Chain, The Way to Flat Organisation. InTech; 2009:357-382. doi:10.5772/6668
+
+2. Rieback MR, Crispo B, Tanenbaum AS. The evolution of RFID security. IEEE Pervasive Computing. 2006;5(1):62-69. doi:10.1109/MPRV.2006.17
+
+3. Rieback MR, Crispo B, Tanenbaum AS. Is your cat infected with a computer virus? In: Proceedings of the 4th Annual IEEE International Conference on Pervasive Computing and Communication. IEEE; 2006:169-179. doi:10.1109/PERCOM.2006.39
+
+4. Karygiannis T, Eydt B, Barber G, Bunn L, Phillips T. Guidelines for Securing Radio Frequency Identification (RFID) Systems. NIST Special Publication 800-98. National Institute of Standards and Technology; April 2007.
+
+5. Bono S, Green M, Stubblefield A, Juels A, Rubin AD, Szydlo M. Security analysis of a cryptographically-enabled RFID device. In: USENIX Security Symposium. 2005:1-16.
+
+6. Hopper NJ, Blum M. Secure human identification protocols. In: Boyd C, ed. Advances in Cryptology - ASIACRYPT 2001. LNCS Vol. 2248. Springer-Verlag; 2001:52-66. doi:10.1007/3-540-45682-1_4
+
+7. Juels A, Weis SA. Authenticating pervasive devices with human protocols. In: Shoup V, ed. Advances in Cryptology - CRYPTO 2005. LNCS Vol. 3621. Springer-Verlag; 2005:293-308. doi:10.1007/11535218_18
+
+8. Tsudik G. YA-TRAP: Yet another trivial RFID authentication protocol. In: Proceedings of the 4th IEEE International Conference on Pervasive Computing and Communication Workshops. IEEE; 2006:640-643. doi:10.1109/PERCOMW.2006.152
+
+9. AsimilyBlog. RFID Vulnerabilities Present Key IoT Security Challenges. July 23, 2024. https://asimily.com/blog/rfid-vulnerabilities-iot-security-challenges/ (accessed October 4, 2025).
+
+10. MiniMe, Mahajivana. RFID-Zapper (EN). The 22nd Chaos Communication Congress (22C3); December 27-30, 2005; Berlin, Germany. https://events.ccc.de/congress/2005/wiki/RFID-Zapper(EN) (accessed October 4, 2025).
+
+11. Flexilis. RFID Passport Shield Failure Demonstration. FLX[2006-0605]; 2006. https://www.flexilis.com/download/RFIDPassportShieldFailureDemonstration.pdf (accessed October 4, 2025).
