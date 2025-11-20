@@ -2,6 +2,13 @@
 
 This project will be on developing a controlled RFID security testing environment that demonstrates vulnerabilities in access control systems by implementing common attacks. The system will be comprised of hardware components for reading and emulating RFID tags and software that executes attacks. The aim is to provide educational value regarding RFID security for institutional access control systems, including the ones on our campus.
 
+## Attacks
+
+We hope to duplicate three common attacks 
+- Card Cloning
+- Eavesdropping
+- Replay Attack
+
 # System Architecture
 ## Hardware Components
 
