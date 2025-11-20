@@ -20,4 +20,15 @@ This new route may actually be better because:
 - Same educational value
 - Shows we can build AND possibly secure systems
 
+# Attacks
+We then also did more research on eavesdropping, which was another attack we wanted to test
+
+## Eavesdropping 
+
+Eavesdropping is when you intercept and record the communication between an RFID tag and reader. So its similar to cloning except you do not need to be close to a card to read it. You just have to be nearby when the card is tapped.
+
+The Proxmark3 has a sniffing command wher eit just goes into a passive listening mode and its antennas listen for nearby RFID communications. 
+
+As an example, an office building could use HID Prox cards for their door access. It's possible to just be standing around with the Proxmark3 in your backpack with the antennas pointed at the reader and capture all communication that happened between the reader and the cards
+
 
