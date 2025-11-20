@@ -12,7 +12,7 @@ We hope to duplicate three common attacks
 # System Architecture
 ## Hardware Components
 
-- [Proxmark RDV4](https://proxmark.com/proxmark-3-hardware/proxmark-3-rdv4)
+- [Proxmark RDV4](https://proxmark.com/proxmark-3-hardware/proxmark-3-rdv4) or Proxmark3?
 - MIFARE Classic cards
 
 ## Access Control Simulation
