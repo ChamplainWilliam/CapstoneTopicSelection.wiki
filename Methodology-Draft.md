@@ -1,9 +1,23 @@
 # Overview
 
-This project will be on developing a controlled RFID security testing environment that demonstrates common attacks. The system will be comprised of hardware components for reading and emulating RFID tags and software that executes attacks.
+This project will be on developing a controlled RFID security testing environment that demonstrates vulnerabilities in access control systems by implementing common attacks. The system will be comprised of hardware components for reading and emulating RFID tags and software that executes attacks. The aim is to provide educational value regarding RFID security for institutional access control systems, including the ones on our campus.
 
-# Hardware Components
+# System Architecture
+## Hardware Components
 
-## RFID Reader System
+- [Proxmark RDV4](https://proxmark.com/proxmark-3-hardware/proxmark-3-rdv4)
+- MIFARE Classic cards
 
-[Proxmark RDV4](https://proxmark.com/proxmark-3-hardware/proxmark-3-rdv4)
+## Access Control Simulation
+- Raspberry Pi
+- Electronic door lock
+
+## Software 
+- Python 3.x
+- Proxmark3 client
+- pyscard
+
+## Development Tools
+- Version Control : Git with GitHub repository
+- Documentation : Markdown files in repository wiki
+
