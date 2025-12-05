@@ -35,3 +35,10 @@ During our own testing, we should expect to see low frequency cards to be easily
 
 ## How cloning might look
 
+```
+lf search
+
+lf hid clone 2004263f88
+
+lf search
+```
