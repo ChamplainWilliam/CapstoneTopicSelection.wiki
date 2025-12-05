@@ -11,7 +11,7 @@ Looking specifically at Champlain's systems, we found the student ID's are from 
 
 Lastly we did some more research on attacks, specifically on replay attacks.
 
-### Replay Attack
+## Replay Attack
 
 Replay attacks involve capturing the entire authentication sequence between a card and a reader. Then the sequence is retransmitted to gain unauthorized access. It's kind of similar to cloning, but captures the entire communication protocol including any authentication response as opposed to just copying the card's identifier.
 
