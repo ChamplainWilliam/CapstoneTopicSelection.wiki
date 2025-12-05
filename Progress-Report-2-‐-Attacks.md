@@ -29,6 +29,9 @@ Starting with low-frequency cards (125 kHz), these are the easiest to clone. The
 
 Then there are high-frequency cards (13.56 MHz). They are much harder to clone because they usually have encryption keys to encrypt their data (except many systems use default keys like FFFFFFFFFFFF or 000000000000)
 
-We are unsure exactly which one of these the Champlain student IDs fall under, but we do know cloning these are possible because a professor has already done it to their ID. 
+We are unsure exactly which one of these the Champlain student IDs fall under, but we do know cloning these are possible because one of the professor's here has already done it to their ID. 
 
 During our own testing, we should expect to see low frequency cards to be easily clonable, but maybe see more obstacles with high-frequency cards.
+
+## How cloning might look
+
