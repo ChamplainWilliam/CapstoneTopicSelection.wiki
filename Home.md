@@ -19,4 +19,4 @@
 - [Progress Report 4](https://github.com/ChamplainWilliam/CapstoneTopicSelection/wiki/Progress-Report-4)
 
 ## Methodology
- - [Methodology]()
+ - [Methodology](https://github.com/ChamplainWilliam/CapstoneTopicSelection/wiki/Methodology)
