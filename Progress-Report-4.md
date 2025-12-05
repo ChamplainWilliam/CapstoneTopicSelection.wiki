@@ -5,3 +5,14 @@ We will have to buy some hardware for our project. One thing we really are looki
 ## Other Research
 
 Looking specifically at Champlain's systems, we found the student ID's are from Higgins Office Products in Portlane, ME. Webcard is the software that all student IDs get pritned from, but there's also another software, OnGuard ID Credential Center that's used to change each card's access levels.
+
+
+# Attacks
+
+Lastly we did some more research on attacks, specifically on replay attacks.
+
+### Replay Attack
+
+Replay attacks involve capturing the entire authentication sequence between a card and a reader. Then the sequence is retransmitted to gain unauthorized access. It's kind of similar to cloning, but captures the entire communication protocol including any authentication response as opposed to just copying the card's identifier.
+
+These types of attacks are most successful on systems with static authentication or systems without any challenge-response protocols implemented. Modern systems as an example, employ nonces (number used once) to ensure authentication sequence is unique.  This prevents replayed data from working.
