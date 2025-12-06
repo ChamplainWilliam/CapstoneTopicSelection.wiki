@@ -31,6 +31,28 @@ This will be purchased from Hacker Warehouse and funded by the Leahy Center
 
 HID 5365EGP00
 
+#### Access Control Simulation Hardware
+
+Raspberry Pi
+
+## Software
+
+- Python 3.x
+- GitHub 
+- VSCode
+- [Proxmark3 Software](https://github.com/RfidResearchGroup/proxmark3)
+
+## Campus System Analysis
+
+### Primary Reader: HID 5365EGP00 Miniprox
+
+#### Specifications (from public datasheet)
+- Technology: HID Prox (proximity)
+- Operating Frequency: 125 kHz (low-frequency)
+- Read Range: 2-4 inches (5-10 cm)
+
+- 
+
 ## Attacks
 
 We hope to duplicate three common attacks
