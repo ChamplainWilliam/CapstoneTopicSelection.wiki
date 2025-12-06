@@ -27,6 +27,10 @@ Through observation and research, we identified the following systems in use on 
 
 This will be purchased from Hacker Warehouse and funded by the Leahy Center
 
+#### Card Reader (Campus equivalent)
+
+HID 5365EGP00
+
 ## Attacks
 
 We hope to duplicate three common attacks
