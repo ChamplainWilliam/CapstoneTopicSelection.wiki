@@ -89,7 +89,7 @@ We are unsure exactly which one of these the Champlain student IDs fall under, b
 
 During our own testing, we should expect to see low frequency cards to be easily clonable, but maybe see more obstacles with high-frequency cards.
 
-## How cloning might look
+#### How cloning might look
 
 ```
 lf search
@@ -98,3 +98,34 @@ lf hid clone 2004263f88
 
 lf search
 ```
+
+### Attack #2: Eavesdropping
+
+Eavesdropping is when you intercept and record the communication between an RFID tag and reader. So its similar to cloning except you do not need to be close to a card to read it. You just have to be nearby when the card is tapped.
+
+The Proxmark3 has a sniffing command where it just goes into a passive listening mode and its antennas listen for nearby RFID communications. 
+
+As an example, an office building could use HID Prox cards for their door access. Then it would be possible to just be standing around with the Proxmark3 in your backpack with the antennas pointed at the reader and capture all communication that happened between the reader and the cards
+
+#### How Eavesdropping might look 
+
+```
+hf snoop
+
+hf list
+```
+
+### Attack #3: Replay Attack
+
+Replay attacks involve capturing the entire authentication sequence between a card and a reader. Then the sequence is retransmitted to gain unauthorized access. It's kind of similar to cloning, but captures the entire communication protocol including any authentication response as opposed to just copying the card's identifier.
+
+These types of attacks are most successful on systems with static authentication or systems without any challenge-response protocols implemented. Modern systems as an example, employ nonces (number used once) to ensure authentication sequence is unique.  This prevents replayed data from working.
+
+#### How Replay Attack might look
+
+```
+hf snoop
+hf list
+hf sim
+```
+
