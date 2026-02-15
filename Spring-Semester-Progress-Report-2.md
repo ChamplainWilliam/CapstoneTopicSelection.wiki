@@ -18,4 +18,14 @@
 4. Upgrade/Update dependences
     - `sudo apt upgrade`
     - `sudo apt update`
-5. Install
+5. Install dependencies
+
+`sudo apt install -y git build-essential libreadline-dev gcc-arm-none-eabi libnewlib-dev \
+libusb-1.0-0-dev libqt5serialport5-dev qtbase5-dev pkg-config`
+
+6. Clone the Iceman fork
+
+```
+git clone https://github.com/RfidResearchGroup/proxmark3.git
+cd proxmark3
+```
