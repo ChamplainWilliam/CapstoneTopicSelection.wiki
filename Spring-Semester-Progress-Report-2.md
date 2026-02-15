@@ -33,7 +33,8 @@ git clone https://github.com/RfidResearchGroup/proxmark3.git
 cd proxmark3
 ```
 
-6. Remove ModemManager (IMPORTANT)
+6. **Remove ModemManager (IMPORTANT)**
+
 Need to remove or disable modem manager from the system before attempting to flash the device. Failure to do so may result in a critical error when flashing the bootloader which can potentially brick the device. But this can easily be avoided by running this command
 
 ```
