@@ -1,4 +1,4 @@
-# Setup (using macOS)
+# Proxmark3 RDV4 Setup Guide for macOS
 
 ## Pre-setup requirements
 ### 1. Install homebrew if you haven't yet already done so:
