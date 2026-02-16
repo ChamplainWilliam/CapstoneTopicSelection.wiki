@@ -45,30 +45,14 @@ This command will automatically:
 2. Wait for macOS to recognize the device
 3. The Proxmark3's LEDs should illuminate, indicating power
 
-## Step 5: Identify the Device Port
-
-Find the device path for your Proxmark3:
-```bash
-ls /dev/cu.*
-```
-
-Look for an entry similar to `/dev/cu.usbmodemiceman1` or `/dev/cu.usbmodem[NUMBER]`. This is your Proxmark3's device path.
-
-## Step 6: Launch the Proxmark3 Client
+## Step 5: Launch the Proxmark3 Client
 
 Start the Proxmark3 client by running:
 ```bash
 pm3
 ```
 
-Or, if you need to specify the port manually:
-```bash
-pm3 -p /dev/cu.usbmodemiceman1
-```
-
-Replace `/dev/cu.usbmodemiceman1` with your actual device path from Step 5.
-
-## Step 7: Verify Connection
+## Step 6: Verify Connection
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2a73dd82-4501-49ab-8d43-fdfe6a4a1a07" />
 
 Once the client launches, you should see:
@@ -84,7 +68,7 @@ hw version
 
 This command displays hardware and firmware version information, confirming successful communication.
 
-## Step 8: Update Firmware (Optional but Recommended)
+## Step 7: Update Firmware (Optional but Recommended)
 
 To ensure you have the latest firmware:
 
@@ -121,18 +105,11 @@ Afterwards we ran `smart upgrade -f` to upgrade the firmware.
 - Verify the USB cable is properly connected
 - Try a different USB port
 - Check cable quality (some cables are power-only)
-- Run `ls /dev/cu.*` again to confirm device path
-
-### Permission Denied
-- macOS may require additional permissions for USB devices
-- Try running with sudo (not recommended long-term)
-- Check System Preferences > Security & Privacy for any blocks
 
 ### Client Won't Connect
 - Ensure no other terminal windows are connected to the device
 - Restart the Proxmark3 by disconnecting and reconnecting USB
 - Verify you're using the correct device path
-
 
 
 # Using the Proxmark Client
