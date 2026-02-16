@@ -1,6 +1,8 @@
-# Proxmark3 RDV4 Setup Guide for macOS
+# Progress Report 2
 
-This guide covers the setup for getting your Proxmark3 RDV4 working on macOS using Homebrew.
+This progress report goes over what we did this past cycle. It mostly covers the setup for getting our Proxmark3 RDV4 working on macOS using Homebrew. 
+
+# Proxmark3 RDV4 Setup Guide for macOS
 
 ## Prerequisites
 
@@ -141,3 +143,10 @@ lf help            LF commands
 ---
 To begin a simple replay attack, you begin with `lf search` and and hold the card you want to simulate near the Proxmark. The Proxmark then reads the signal and gathers the information on the RFID. As seen in the screenshot below, we took our school ID card to gather the raw, which is the main ingredient in a replay attack.
 <img width="596" height="327" alt="Screenshot 2026-02-16 at 12 49 19 AM" src="https://github.com/user-attachments/assets/f3dc5b4b-78c9-4bef-bc2f-ae6eb5f91257" />
+
+Then you take the raw from the lf search and put it in an lf hid sim command
+```
+lf hid sim -r <raw>
+```
+
+This way the Proxmark can be used in place of a card to scan into somewhere. It will keep giving outputting that same signal until you press the button on the Proxmark to stop it. So technically if a student were living at 194, you could get into the building through the first scanner with the Proxmark, then through the second set of doors, then go up the stairs to their suite and get in there too. 
