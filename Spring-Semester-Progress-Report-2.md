@@ -94,6 +94,7 @@ pm3-flash-all
 ```
 
 **Note: Keep the Proxmark3 connected during the entire flashing process. Do not disconnect until complete.**
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/5cfef4bb-3eea-4d53-805c-0718b6ca622f" />
 
 ## Troubleshooting
 
