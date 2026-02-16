@@ -94,8 +94,13 @@ pm3-flash-all
 ```
 
 **Note: Keep the Proxmark3 connected during the entire flashing process. Do not disconnect until complete.**
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/5cfef4bb-3eea-4d53-805c-0718b6ca622f" />
 
+Originally, our firmware was not up to date.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/5cfef4bb-3eea-4d53-805c-0718b6ca622f" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/bbe34fa3-125c-4ab1-88a0-b9c78eaa1fe7" />
+
+With your Proxmark3 unplugged from your machine, press and hold the button on your Proxmark3 as you plug it into a USB port. You can release the button, two of the four LEDs should stay on. You are now in bootloader mode.
 ## Troubleshooting
 
 ### Device Not Found
@@ -123,5 +128,3 @@ You're now ready to use your Proxmark3! Common starting commands include:
 - `lf search` - Search for low-frequency tags
 - `hf search` - Search for high-frequency tags
 - `help` - View available commands
-
-For specific Proxmark3 operations and RFID/NFC research, refer to the official documentation and your coursework materials.
