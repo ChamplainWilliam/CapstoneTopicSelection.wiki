@@ -105,12 +105,14 @@ With your Proxmark3 unplugged from your machine, press and hold the button on yo
 
 Our smart card module version was outdated, by running `hw status` you can find out your Proxmark hardware and software.
 
-<img width="639" height="388" alt="image" src="https://github.com/user-attachments/assets/943a1f52-8db4-444f-bcdf-f8d9bb79cabe" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/943a1f52-8db4-444f-bcdf-f8d9bb79cabe" />
 
-Your 
-<img width="638" height="554" alt="image" src="https://github.com/user-attachments/assets/c0da02e3-a1d9-4167-8229-31238bce5fef" />
+In order to upgrade the firmware, you have to find the file from the repo you tapped earlier. In this case we had to navigate to the repo and find the file manually.
+`/opt/homebrew/share/proxmark3/firmware/sim014.bin`  
+Afterwards we ran `smart upgrade -f`
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c0da02e3-a1d9-4167-8229-31238bce5fef" />
 
-<img width="639" height="480" alt="image" src="https://github.com/user-attachments/assets/3dd67782-2779-4437-a9e9-3ef188d7219d" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/3dd67782-2779-4437-a9e9-3ef188d7219d" />
 
 ## Troubleshooting
 
