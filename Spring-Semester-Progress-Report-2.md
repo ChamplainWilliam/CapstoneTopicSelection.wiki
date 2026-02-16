@@ -120,11 +120,13 @@ With your Proxmark3 unplugged from your machine, press and hold the button on yo
 - Verify you're using the correct device path
 
 ## Next Steps
-
-You're now ready to use your Proxmark3! Common starting commands include:
+Common starting commands include:
 
 - `hw status` - Check hardware status
 - `hw tune` - Tune antenna (visualize field strength)
 - `lf search` - Search for low-frequency tags
 - `hf search` - Search for high-frequency tags
 - `help` - View available commands
+
+# Using the Proxmark Client
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2a73dd82-4501-49ab-8d43-fdfe6a4a1a07" />
