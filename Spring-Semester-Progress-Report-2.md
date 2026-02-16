@@ -130,13 +130,6 @@ Your
 - Restart the Proxmark3 by disconnecting and reconnecting USB
 - Verify you're using the correct device path
 
-## Next Steps
-Common starting commands include:
 
-- `hw status` - Check hardware status
-- `hw tune` - Tune antenna (visualize field strength)
-- `lf search` - Search for low-frequency tags
-- `hf search` - Search for high-frequency tags
-- `help` - View available commands
 
 # Using the Proxmark Client
