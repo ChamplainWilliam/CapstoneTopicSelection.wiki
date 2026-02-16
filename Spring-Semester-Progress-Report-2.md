@@ -109,7 +109,8 @@ Our smart card module version was outdated, by running `hw status` you can find 
 
 In order to upgrade the firmware, you have to find the file from the repo you tapped earlier. In this case we had to navigate to the repo and find the file manually.
 `/opt/homebrew/share/proxmark3/firmware/sim014.bin`  
-Afterwards we ran `smart upgrade -f`
+Afterwards we ran `smart upgrade -f` to upgrade the firmware.
+
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c0da02e3-a1d9-4167-8229-31238bce5fef" />
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/3dd67782-2779-4437-a9e9-3ef188d7219d" />
