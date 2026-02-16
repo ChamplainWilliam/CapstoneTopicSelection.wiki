@@ -109,7 +109,6 @@ Afterwards we ran `smart upgrade -f` to upgrade the firmware.
 ### Client Won't Connect
 - Ensure no other terminal windows are connected to the device
 - Restart the Proxmark3 by disconnecting and reconnecting USB
-- Verify you're using the correct device path
 
 
 # Using the Proxmark Client
