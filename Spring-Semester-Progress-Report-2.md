@@ -113,4 +113,31 @@ Afterwards we ran `smart upgrade -f` to upgrade the firmware.
 
 # Using the Proxmark Client
 
-<img width="auto" height="auto" alt="Screenshot 2026-02-16 at 12 44 49 AM" src="https://github.com/user-attachments/assets/c928f755-9d0b-4ae6-ac32-1a76d9036e85" />
+## Quick Reference Card
+```
+Hardware
+--------
+hw status          Check device health
+hw tune            Find optimal card position
+hw version         Show firmware version
+
+Auto Detection
+--------------
+hf search          Find any HF card
+lf search          Find any LF card
+
+Cloning
+-------
+lf hid clone -r RAW       Clone HID Prox
+
+Help
+----
+help               All commands
+hf help            HF commands
+lf help            LF commands
+[cmd] help         Specific command help
+```
+
+---
+To begin a simple replay attack, you begin with `lf search` and and hold the card you want to simulate near the Proxmark. The Proxmark then reads the signal and gathers the information on the RFID. As seen in the screenshot below, we took our school ID card to gather the raw, which is the main ingredient in a replay attack.
+<img width="596" height="327" alt="Screenshot 2026-02-16 at 12 49 19 AM" src="https://github.com/user-attachments/assets/f3dc5b4b-78c9-4bef-bc2f-ae6eb5f91257" />
