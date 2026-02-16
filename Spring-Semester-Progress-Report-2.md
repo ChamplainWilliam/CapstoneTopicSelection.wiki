@@ -130,3 +130,7 @@ Common starting commands include:
 
 # Using the Proxmark Client
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2a73dd82-4501-49ab-8d43-fdfe6a4a1a07" />
+
+<img width="639" height="388" alt="image" src="https://github.com/user-attachments/assets/943a1f52-8db4-444f-bcdf-f8d9bb79cabe" />
+
+<img width="638" height="554" alt="image" src="https://github.com/user-attachments/assets/c0da02e3-a1d9-4167-8229-31238bce5fef" />
