@@ -22,8 +22,7 @@ This is to retrieve the dependencies for compiling and flashing the firmware and
 ```
 sudo apt update 
 
-sudo apt install -y git build-essential libreadline-dev gcc-arm-none-eabi libnewlib-dev \
-libusb-1.0-0-dev libqt5serialport5-dev qtbase5-dev pkg-config
+sudo apt install git ca-certificates build-essential pkg-config libreadline-dev gcc-arm-none-eabi libnewlib-dev qtbase5-dev
 ```
 
 5. Clone the Iceman fork
