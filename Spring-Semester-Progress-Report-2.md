@@ -29,7 +29,6 @@ sudo apt install git ca-certificates build-essential pkg-config libreadline-dev 
 
 ```
 git clone https://github.com/RfidResearchGroup/proxmark3.git
-cd proxmark3
 ```
 
 6. Remove ModemManager **(IMPORTANT)**
