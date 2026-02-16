@@ -112,3 +112,5 @@ Afterwards we ran `smart upgrade -f` to upgrade the firmware.
 
 
 # Using the Proxmark Client
+
+<img width="auto" height="auto" alt="Screenshot 2026-02-16 at 12 44 49 AM" src="https://github.com/user-attachments/assets/c928f755-9d0b-4ae6-ac32-1a76d9036e85" />
