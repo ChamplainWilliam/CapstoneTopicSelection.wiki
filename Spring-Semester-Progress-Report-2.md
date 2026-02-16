@@ -44,9 +44,10 @@ sudo apt remove modemmanager
 7. Connecting the Promark3 RDV4
     - Plug the Proxmark3 into the computer with the provided USB cable
     - Check connectivity to the device with
+
 ```
 sudo dmesg | grep -i usb
 ```
 
-    - It should look like this:
+It should look like this:
 
