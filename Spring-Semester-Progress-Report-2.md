@@ -1,20 +1,126 @@
 # Proxmark3 RDV4 Setup Guide for macOS
 
-## Pre-setup requirements
-### 1. Install homebrew if you haven't yet already done so:
+This guide covers the setup for getting your Proxmark3 RDV4 working on macOS using Homebrew.
 
-`http://brew.sh/`
+## Prerequisites
 
-### 2. Install xquartz:
+Before beginning the installation, ensure you have:
+- macOS operating system
+- Proxmark3 RDV4 hardware
+- USB cable to connect the Proxmark3 to your Mac
+- Administrator access to your Mac
 
-`brew install xquartz`
+## Step 1: Install Homebrew
 
-### 3. Tap this repo using brew:
+If you don't already have Homebrew installed, open Terminal and run:
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
 
-`brew tap RfidResearchGroup/proxmark3`
+## Step 2: Install Proxmark3 Repository
 
-### 4. Install Proxmark3:
+Add the Proxmark3 tap to Homebrew:
+```bash
+brew tap rfidresearchgroup/proxmark3
+```
 
-`brew install proxmark3` for stable release
+This adds the RRG (RFID Research Group) repository to your Homebrew sources.
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/24befb52-2f67-42c4-8988-64ce2149264b" />
+## Step 3: Install Proxmark3 Software
+
+Install the Proxmark3 client and dependencies:
+```bash
+brew install proxmark3
+```
+
+This command will automatically:
+- Download all required dependencies
+- Compile the Proxmark3 software
+- Install the client tools
+- Set up necessary drivers
+
+## Step 4: Connect Your Proxmark3
+
+1. Connect your Proxmark3 RDV4 to your Mac using the USB cable
+2. Wait for macOS to recognize the device
+3. The Proxmark3's LEDs should illuminate, indicating power
+
+## Step 5: Identify the Device Port
+
+Find the device path for your Proxmark3:
+```bash
+ls /dev/cu.*
+```
+
+Look for an entry similar to `/dev/cu.usbmodemiceman1` or `/dev/cu.usbmodem[NUMBER]`. This is your Proxmark3's device path.
+
+## Step 6: Launch the Proxmark3 Client
+
+Start the Proxmark3 client by running:
+```bash
+pm3
+```
+
+Or, if you need to specify the port manually:
+```bash
+pm3 -p /dev/cu.usbmodemiceman1
+```
+
+Replace `/dev/cu.usbmodemiceman1` with your actual device path from Step 5.
+
+## Step 7: Verify Connection
+
+Once the client launches, you should see:
+- Connection confirmation messages
+- Proxmark3 version information
+- Device firmware details
+- A command prompt: `[usb] pm3 -->`
+
+Test the connection by running:
+```bash
+hw version
+```
+
+This command displays hardware and firmware version information, confirming successful communication.
+
+## Step 8: Update Firmware (Optional but Recommended)
+
+To ensure you have the latest firmware:
+
+1. Check your current firmware version with `hw version`
+2. If an update is available, flash the latest firmware:
+```bash
+pm3-flash-all
+```
+
+**Note: Keep the Proxmark3 connected during the entire flashing process. Do not disconnect until complete.**
+
+## Troubleshooting
+
+### Device Not Found
+- Verify the USB cable is properly connected
+- Try a different USB port
+- Check cable quality (some cables are power-only)
+- Run `ls /dev/cu.*` again to confirm device path
+
+### Permission Denied
+- macOS may require additional permissions for USB devices
+- Try running with sudo (not recommended long-term)
+- Check System Preferences > Security & Privacy for any blocks
+
+### Client Won't Connect
+- Ensure no other terminal windows are connected to the device
+- Restart the Proxmark3 by disconnecting and reconnecting USB
+- Verify you're using the correct device path
+
+## Next Steps
+
+You're now ready to use your Proxmark3! Common starting commands include:
+
+- `hw status` - Check hardware status
+- `hw tune` - Tune antenna (visualize field strength)
+- `lf search` - Search for low-frequency tags
+- `hf search` - Search for high-frequency tags
+- `help` - View available commands
+
+For specific Proxmark3 operations and RFID/NFC research, refer to the official documentation and your coursework materials.
