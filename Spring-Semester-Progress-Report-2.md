@@ -51,9 +51,9 @@ Start the Proxmark3 client by running:
 ```bash
 pm3
 ```
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2a73dd82-4501-49ab-8d43-fdfe6a4a1a07" />
 
 ## Step 6: Verify Connection
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2a73dd82-4501-49ab-8d43-fdfe6a4a1a07" />
 
 Once the client launches, you should see:
 - Connection confirmation messages
