@@ -153,3 +153,5 @@ lf hid sim -r <raw>
 ```
 
 This way the Proxmark can be used in place of a card to scan into somewhere. It will keep giving outputting that same signal until you press the button on the Proxmark to stop it. So technically if a student were living at 194, you could get into the building through the first scanner with the Proxmark, then through the second set of doors, then go up the stairs to their suite and get in there too. 
+
+We were able to test this command and got access. Alternatively, the same raw can be taken from the lf search and be cloned onto a T5577 LF card. 
