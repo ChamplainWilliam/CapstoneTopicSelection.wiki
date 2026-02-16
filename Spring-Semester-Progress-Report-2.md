@@ -134,3 +134,5 @@ Common starting commands include:
 <img width="639" height="388" alt="image" src="https://github.com/user-attachments/assets/943a1f52-8db4-444f-bcdf-f8d9bb79cabe" />
 
 <img width="638" height="554" alt="image" src="https://github.com/user-attachments/assets/c0da02e3-a1d9-4167-8229-31238bce5fef" />
+
+<img width="639" height="480" alt="image" src="https://github.com/user-attachments/assets/3dd67782-2779-4437-a9e9-3ef188d7219d" />
