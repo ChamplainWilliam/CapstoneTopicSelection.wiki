@@ -86,7 +86,7 @@ Originally, our firmware was not up to date.
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/5cfef4bb-3eea-4d53-805c-0718b6ca622f" />
 
-We just followed along the steps to update our firmware.
+We just followed along with the steps it told us to update our firmware.
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/bbe34fa3-125c-4ab1-88a0-b9c78eaa1fe7" />
 
