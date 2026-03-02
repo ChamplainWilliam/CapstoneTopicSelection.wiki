@@ -18,3 +18,6 @@ Now with the raw data obtained from the original card, the cloning process is do
 
 
 
+The Proxmark lets us know the cloning is done because it says "Done!". We then double checked the clone by using the lf hid reader command against the new cloned card.
+
+
