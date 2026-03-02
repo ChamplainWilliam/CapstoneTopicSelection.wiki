@@ -34,6 +34,9 @@ After we wiped the card, we ran the lf hid reader command again to confirm that 
 
 <img width="622" height="370" alt="image" src="https://github.com/user-attachments/assets/54338537-3a5e-4436-9820-4a5445c99f4b" />
 
-It came back blank so it has been wiped.
+It came back blank so it has been successfully wiped.
 
+## Brute Forcing
+
+Brute forcing was the other thing we looked into this week. A brute force attack is where an attacker attempts every possible combination of values until the correct one is found. So it doesn't rely on any prior knowledge of the credentials, but exploits the fact that there are a finite number of inputs. In the context of our project, our brute force attack involves the replay attack from last week. We simulate sequential card values against a reader to determine a valid credential. If the simulated value matches a card in the system, the reader will grant access. 
 
