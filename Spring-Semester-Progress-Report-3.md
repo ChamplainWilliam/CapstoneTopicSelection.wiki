@@ -52,7 +52,7 @@ lf hid brute -v -w H10301 --field cn --fc 163 --cn 39000 --down
 
 Breaking down this command,
 
-* `-v` - is verbose mode. it provides a detailed output for each attempt so we can see each iteration.
+* `-v` - verbose mode. it provides a detailed output for each attempt so we can see each iteration.
 
 * `-w H10301` - specifies the Wiegand format to use. H10301 is the standard HID 26-bit format. It's telling the Proxmark how to structure the data its transmitting.
 
