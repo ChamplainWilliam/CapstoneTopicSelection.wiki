@@ -64,4 +64,5 @@ Breaking down this command,
 
 --down this sets the direction for the Proxmark. So it will count downwards from 39000.
 
+We ended up getting a signal back at CN 38998, so we just ran an lf hid sim with that value to check again and it worked. This was tested on the Joyce 310 reader.
 
