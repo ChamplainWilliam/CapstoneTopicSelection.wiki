@@ -51,18 +51,18 @@ lf hid brute -v -w H10301 --field cn --fc 163 --cn 39000 --down
 ```
 
 Breaking down this command,
-```
--v is verbose mode. it provides a detailed output for each attempt so we can see each iteration.
 
--w H10301 specifies the Wiegand format to use. H10301 is the standard HID 26-bit format. It's telling the Proxmark how to structure the data its transmitting.
+* `-v` - is verbose mode. it provides a detailed output for each attempt so we can see each iteration.
 
---field cn tells the brute force which field to iterate over. In this case, we're iterating over the card number (CN) because we know the facility code is 163.
+* `-w H10301` - specifies the Wiegand format to use. H10301 is the standard HID 26-bit format. It's telling the Proxmark how to structure the data its transmitting.
 
---fc 163 this is what we just said above, we're setting the facility code to 163.
+* `--field cn` - tells the brute force which field to iterate over. In this case, we're iterating over the card number (CN) because we know the facility code is 163.
 
---cn 39000 this is the starting card number for the brute force. We set it to 39000 because it was close to our card number. 
+* `--fc 163` - this is what we just said above, we're setting the facility code to 163.
 
---down this sets the direction for the Proxmark. So it will count downwards from 39000.
-```
+* `--cn 39000` - this is the starting card number for the brute force. We set it to 39000 because it was close to our card number. 
+
+* `--down` - this sets the direction for the Proxmark. So it will count downwards from 39000.
+
 We ended up getting a signal back at CN 38998, so we just ran an `lf hid sim` with that value to check again and it worked. This was tested on the Joyce 310 reader.
 
