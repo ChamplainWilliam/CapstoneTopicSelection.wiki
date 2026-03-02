@@ -24,7 +24,7 @@ However, from our research last semester, we know that having more layers beyond
 
 ## Wiping Card
 
-After we did our testing we wiped our card so it was clean again. To do this we used the lf t55xx wipe command. This targets the T55x7 tag and zeroes out a lot values on the card. 
+After we did our testing we wiped our card so it was clean again. To do this we used the `lf t55xx wipe` command. This targets the T55x7 tag and zeroes out a lot values on the card. 
 
 <img width="622" height="338" alt="image" src="https://github.com/user-attachments/assets/5c86b8f0-bb89-44e4-a1b0-6fa7b37a51c2" />
 
