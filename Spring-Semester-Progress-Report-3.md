@@ -10,7 +10,7 @@ So the first step in cloning one of our ID's is to use the `lf search` command. 
 
 <img width="624" height="331" alt="image" src="https://github.com/user-attachments/assets/01b482c2-92b4-4966-bb13-c95498440089" />
 
-When we ran an `lf search` on our ID, it identified our student ID as an HID H120301 card with a facility code (FC) of 163 and a card number (CN) of 38485. The raw tag data read as 0000000000002005472cab. The search also returned matching data under the Indala 26-bit format (FC: 2617, CN:1621), but we mostly just looked at the raw tag data.
+When we ran an `lf search` on our ID, it identified our student ID as an HID H10301 card with a facility code (FC) of 163 and a card number (CN) of 38485. The raw tag data read as 0000000000002005472cab. The search also returned matching data under the Indala 26-bit format (FC: 2617, CN:1621), but we mostly just looked at the raw tag data.
 
 Now with the raw data obtained from the original card, the cloning process is done using the `lf hid clone` command. We use it with the `-r` flag followed by the raw hex value from above. Technically now that you've read our progress report you can make a clone of our IDs with the raw values.
 
