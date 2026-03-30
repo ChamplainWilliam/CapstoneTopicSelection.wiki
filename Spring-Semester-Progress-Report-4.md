@@ -12,13 +12,14 @@ We ran an `hf search` on a different credit card. `hf search` is just the Proxma
 
 In this case it tried ISO 14443-A and the tag responded. The Proxmark pulled the UID, ATQA, SAK, ATS, and historical bytes, which are all stuff the tag hands over just by being in range. So it's mostly just surface level information.
 
+So then we tried `emv reader`.
 
-This is from running the `emv` command and putting one of our debit cards up to the Proxmark.
+<img width="627" height="222" alt="image" src="https://github.com/user-attachments/assets/10ec44b7-6dfa-45b8-910e-ac9715a27822" />\
+
+This is from running the `emv reader` command and putting one of our debit cards up to the Proxmark.
 emv is a payment method based on technical standards for smart payment cards and for payment terminals and automated teller machines. it stands for europay mastercard visa
 
 So running the command tells our Proxmark to act as a payment terminal. It selects payment method (credit or debit and type of card) and reads the cards data (card number, expiration).
-
-<img width="627" height="222" alt="image" src="https://github.com/user-attachments/assets/10ec44b7-6dfa-45b8-910e-ac9715a27822" />\
 
 We drew over the actual data because it's live card data 
 
