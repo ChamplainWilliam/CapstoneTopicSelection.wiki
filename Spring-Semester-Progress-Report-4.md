@@ -6,6 +6,13 @@ As the name implies, high frequency RFID operates at a higher frequency. Low fre
 
 So our school IDs are low frequency so to take a look at high frequency, we did it on our own debit and credit cards
 
+We ran an `hf search` on a different credit card. `hf search` is just the Proxmark sending out a high frequency signal and listening for any tag that responds. 
+
+<img width="620" height="446" alt="image" src="https://github.com/user-attachments/assets/31bf76e2-7863-455a-95d6-1ca5ac1be970" />
+
+In this case it tried ISO 14443-A and the tag responded. The Proxmark pulled the UID, ATQA, SAK, ATS, and historical bytes, which are all stuff the tag hands over just by being in range. So it's mostly just surface level information.
+
+
 This is from running the `emv` command and putting one of our debit cards up to the Proxmark.
 emv is a payment method based on technical standards for smart payment cards and for payment terminals and automated teller machines. it stands for europay mastercard visa
 
