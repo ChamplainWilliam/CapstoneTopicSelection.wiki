@@ -11,4 +11,6 @@ emv is a payment method based on technical standards for smart payment cards and
 
 So running the command tells our Proxmark to act as a payment terminal. It selects payment method (credit or debit and type of card) and reads the cards data (card number, expiration).
 
-<img width="627" height="222" alt="image" src="https://github.com/user-attachments/assets/10ec44b7-6dfa-45b8-910e-ac9715a27822" />
+<img width="627" height="222" alt="image" src="https://github.com/user-attachments/assets/10ec44b7-6dfa-45b8-910e-ac9715a27822" />\
+
+We drew over the actual data because it's live card data 
