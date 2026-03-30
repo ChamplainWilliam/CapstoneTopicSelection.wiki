@@ -14,7 +14,7 @@ In this case it tried ISO 14443-A and the tag responded. The Proxmark pulled the
 
 So then we tried `emv reader`.
 
-<img width="627" height="222" alt="image" src="https://github.com/user-attachments/assets/10ec44b7-6dfa-45b8-910e-ac9715a27822" />\
+<img width="627" height="222" alt="image" src="https://github.com/user-attachments/assets/10ec44b7-6dfa-45b8-910e-ac9715a27822" />
 
 This is from running the `emv reader` command and putting one of our debit cards up to the Proxmark.
 emv is a payment method based on technical standards for smart payment cards and for payment terminals and automated teller machines. it stands for europay mastercard visa
