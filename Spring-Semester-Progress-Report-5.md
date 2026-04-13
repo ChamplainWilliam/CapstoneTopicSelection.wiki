@@ -8,4 +8,7 @@ During our meeting with Cory, we just explained the gist of our project and how 
 After the meeting we thought we were in the clear but no there was more to it! A couple days pass and we received an email essentially stating we had to complete an "educational program" and write a 750 word essay on what happened and what we can gather from this whole experience (the essay may or may not have been written with help from AI). Wrote up the essay, emailed it, and looked the other way.
 
 ## Ryan Help
-We discussed with Ryan Gillen about the incident and looked to him for some help and he was kind enough to work something out. He lent us another low frequency id card that only had limited permissions. We never got to experiment with the card other than read its data with a `lf search`.
+We discussed with Ryan Gillen about the incident and looked to him for some help and he was kind enough to work something out. He lent us another low frequency id card that only had limited permissions. We never got to really experiment with the card other than read its data with a `lf search`.
+
+## Moving Forward
+Nearing the end of our project we wanted to just wrap everything up where we are now. We thought this was a good stopping point as we also did not want to end up in the same situation and have another meeting.
