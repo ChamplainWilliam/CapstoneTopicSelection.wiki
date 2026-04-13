@@ -12,3 +12,5 @@ We discussed with Ryan Gillen about the incident and looked to him for some help
 
 ## Moving Forward
 Nearing the end of our project we wanted to just wrap everything up where we are now. We thought this was a good stopping point as we also did not want to end up in the same situation and have another meeting. We do want to finish up some last bits with low frequency but are still waiting to hear back from CPS.
+
+We've mostly just been focused on wrapping up the semester's work with the last presentation, the final paper, and the website.
