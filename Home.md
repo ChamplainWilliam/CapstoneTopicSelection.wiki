@@ -19,7 +19,7 @@
 - [Progress Report 4](https://github.com/ChamplainWilliam/CapstoneTopicSelection/wiki/Progress-Report-4-%E2%80%90-Funding-for-Project-and-Replay-Attack)
 
 ## Spring Progress Reports 
-- [Progress Report 1&2](https://github.com/ChamplainWilliam/RFIDCapstone/wiki/Spring-Semester-Progress-Report-2)
+- [Progress Report 2](https://github.com/ChamplainWilliam/RFIDCapstone/wiki/Spring-Semester-Progress-Report-2)
 - [Progress Report 3](https://github.com/ChamplainWilliam/RFIDCapstone/wiki/Spring-Semester-Progress-Report-3)
 - [Progress Report 4](https://github.com/ChamplainWilliam/RFIDCapstone/wiki/Spring-Semester-Progress-Report-4)
 - [Progress Report 5](https://github.com/ChamplainWilliam/RFIDCapstone/wiki/Spring-Semester-Progress-Report-5)
